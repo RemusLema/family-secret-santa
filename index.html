@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Secret Santa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Snowflakes -->
+    <div class="snowflake">❅</div>
+    <div class="snowflake">❆</div>
+    <div class="snowflake">❅</div>
+    <div class="snowflake">❆</div>
+    <div class="snowflake">❅</div>
+    <div class="snowflake">❆</div>
+    <div class="snowflake">❅</div>
+    <div class="snowflake">❆</div>
+    <div class="snowflake">❅</div>
+    <div class="snowflake">❆</div>
+    <h3>✨ Your Links Are Ready! ✨</h3>
+    <p>Send each link to the respective person.</p>
+    <div id="links-container"></div>
+    </div>
+    </div>
+
+    <!-- REVEAL VIEW -->
+    <div id="reveal-view" class="hidden reveal-card">
+        <h2>Hi <span id="user-name"></span>!</h2>
+        <p>Ready to see who you got?</p>
+
+        <button id="reveal-btn">Draw Name 🎁</button>
+
+        <div id="reveal-result" class="reveal-content hidden">
+            <div>You are the Secret Santa for:</div>
+            <div id="target-name" style="font-size: 2.5rem; margin: 1rem 0;"></div>
+            <div id="target-wishlist" class="wishlist-display hidden"></div>
+        </div>
+    </div>
+
+    <footer>
+        Made with ❤️ for the Family
+    </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
